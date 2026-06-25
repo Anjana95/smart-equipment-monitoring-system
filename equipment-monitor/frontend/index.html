@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Equipment Monitoring System</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="dashboard-shell">
+        <header class="dashboard-header">
+            <div>
+                <p class="eyebrow">Industrial Operations</p>
+                <h1>Smart Equipment Monitoring System</h1>
+            </div>
+            <div class="system-status">
+                <span class="status-dot"></span>
+                Live Dashboard
+            </div>
+        </header>
+
+        <section class="summary-grid" aria-label="Equipment summary">
+            <article>
+                <span id="total-count">0</span>
+                <p>Total Assets</p>
+            </article>
+            <article>
+                <span id="healthy-count">0</span>
+                <p>Healthy</p>
+            </article>
+            <article>
+                <span id="attention-count">0</span>
+                <p>Needs Attention</p>
+            </article>
+        </section>
+
+        <section>
+            <div class="section-heading">
+                <h2>Equipment Dashboard</h2>
+                <p>Monitor status and start maintenance actions.</p>
+            </div>
+            <div id="equipment-grid" class="equipment-grid"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
